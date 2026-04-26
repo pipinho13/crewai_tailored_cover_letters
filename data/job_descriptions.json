@@ -1,0 +1,94 @@
+{
+  "jobs": [
+    {
+      "id": "01",
+      "title": "Senior ML Engineer",
+      "company": "Stripe",
+      "industry": "fintech / payments",
+      "location": "San Francisco, CA (hybrid)",
+      "seniority": "senior",
+      "description": "## About Stripe\nStripe builds economic infrastructure for the internet, processing hundreds of billions of dollars annually for businesses of every size. Our Risk and Fraud teams protect this ecosystem with state-of-the-art ML systems.\n\n## Role Overview\nWe are hiring a Senior ML Engineer to design, train, and deploy fraud detection and risk scoring models at Stripe scale (millions of decisions per second, sub-50ms latency).\n\n## Key Responsibilities\n- Build and own end-to-end fraud detection models from feature engineering through production serving.\n- Improve precision/recall on existing card-not-present and account-takeover detectors.\n- Partner with risk analysts to translate fraud patterns into ML features.\n- Operate models in production: monitoring, drift detection, A/B testing, and rapid retraining.\n- Mentor mid-level engineers and contribute to ML platform decisions.\n\n## Required Qualifications\n- 5+ years of production ML experience with tabular data.\n- Expertise in gradient boosting (XGBoost / LightGBM) and deep learning (PyTorch).\n- Hands-on MLOps: experiment tracking (MLflow / W&B), pipeline orchestration (Airflow), CI/CD for models.\n- Experience deploying on AWS or GCP with sub-100ms inference latency.\n- Track record of measurable business impact (fraud loss reduction, revenue protection).\n\n## Nice-to-Have\n- Prior fraud or payments domain experience.\n- ONNX or TorchServe for low-latency serving.\n- Open-source contributions.\n\n## Tech Stack\nPython, PyTorch, LightGBM, XGBoost, MLflow, Airflow, AWS SageMaker, ONNX Runtime, Kafka, Redis, PostgreSQL.\n\n## Compensation\n$220k–$280k base + equity + benefits."
+    },
+    {
+      "id": "02",
+      "title": "Senior NLP / LLM Engineer",
+      "company": "Anthropic",
+      "industry": "AI safety / LLMs",
+      "location": "San Francisco, CA",
+      "seniority": "senior",
+      "description": "## About Anthropic\nAnthropic is an AI safety company building reliable, interpretable, and steerable AI systems. We are the team behind Claude.\n\n## Role Overview\nWe are seeking a Senior NLP / LLM Engineer to ship LLM-powered product features and improve fine-tuning, RAG, and evaluation pipelines for Claude products.\n\n## Key Responsibilities\n- Design and ship production LLM features: structured generation, tool use, retrieval-augmented systems.\n- Build evaluation harnesses for hallucination, factuality, and safety regressions.\n- Optimize prompt engineering, context management, and inference cost.\n- Collaborate with safety and alignment researchers on applied use-cases.\n- Own end-to-end deployment of NLP services serving high QPS.\n\n## Required Qualifications\n- 5+ years of NLP engineering experience with transformer-based models.\n- Hands-on experience with Hugging Face Transformers, fine-tuning, and tokenization.\n- Production experience with LLM APIs (OpenAI, Anthropic) and RAG pipelines.\n- Strong Python and PyTorch.\n- Experience deploying NLP systems at scale (millions of requests / day).\n\n## Nice-to-Have\n- Experience with RLHF or constitutional AI techniques.\n- Publications at NeurIPS, ICML, ACL, or EMNLP.\n- Open-source NLP contributions.\n\n## Tech Stack\nPython, PyTorch, Hugging Face Transformers, LangChain, FastAPI, Kubernetes, GCP / AWS, Weaviate / Pinecone.\n\n## Compensation\n$240k–$310k base + significant equity."
+    },
+    {
+      "id": "03",
+      "title": "Senior Recommender Systems Engineer",
+      "company": "Netflix",
+      "industry": "streaming / media",
+      "location": "Los Gatos, CA (hybrid)",
+      "seniority": "senior",
+      "description": "## About Netflix\nNetflix is the world's leading streaming entertainment service with 270M+ paid memberships across 190 countries.\n\n## Role Overview\nThe Personalization team is hiring a Senior Engineer to improve title, row, and artwork recommendations using collaborative filtering, two-tower retrieval models, and contextual bandits.\n\n## Key Responsibilities\n- Build and scale recommendation models powering the homepage and search.\n- Run online experiments (A/B tests) and interpret long-term member retention impact.\n- Improve embedding-based retrieval and ranking systems.\n- Partner with research scientists to productionize new recommendation methods.\n- Drive code-quality and on-call ownership for recommendation services.\n\n## Required Qualifications\n- 5+ years building production recommendation systems at scale.\n- Strong knowledge of collaborative filtering, two-tower / DSSM, and ranking models.\n- Production PyTorch or TensorFlow.\n- Comfortable with offline & online evaluation, counterfactual analysis.\n- Solid Python; familiarity with Spark or comparable big-data tooling.\n\n## Nice-to-Have\n- Contextual bandits or reinforcement learning for recs.\n- Experience with embedding-based retrieval (FAISS, ScaNN).\n- Prior streaming, e-commerce, or media domain.\n\n## Tech Stack\nPython, PyTorch, TensorFlow, Spark, AWS, Kafka, Cassandra, Metaflow.\n\n## Compensation\n$300k–$450k total comp."
+    },
+    {
+      "id": "04",
+      "title": "Staff MLOps Engineer",
+      "company": "Databricks",
+      "industry": "data + AI platform",
+      "location": "Remote (US)",
+      "seniority": "staff",
+      "description": "## About Databricks\nDatabricks unifies data, analytics, and AI on a single platform built around Apache Spark, Delta Lake, and MLflow.\n\n## Role Overview\nThe ML Platform team is hiring a Staff MLOps Engineer to lead the architecture of model lifecycle infrastructure used by tens of thousands of customers.\n\n## Key Responsibilities\n- Lead the design of feature stores, model registry, and model serving infrastructure.\n- Drive cross-team initiatives spanning training, serving, monitoring, and governance.\n- Define MLOps best practices and contribute to MLflow open-source.\n- Mentor senior engineers and influence org-level technical direction.\n- Engage with strategic customers on ML platform architecture.\n\n## Required Qualifications\n- 8+ years of software engineering, including 4+ in ML platform or MLOps.\n- Deep expertise in MLflow, Airflow / Prefect, Kubernetes.\n- Experience designing platforms used by hundreds of internal teams or external customers.\n- Strong Python; comfort with Scala or Java for Spark internals is a plus.\n- Track record of leading staff-level technical initiatives.\n\n## Nice-to-Have\n- Open-source maintainership.\n- Experience with Delta Lake / Iceberg.\n- Prior Spark internals work.\n\n## Tech Stack\nPython, Scala, Spark, Delta Lake, MLflow, Kubernetes, AWS / Azure / GCP.\n\n## Compensation\n$320k–$420k base + equity."
+    },
+    {
+      "id": "05",
+      "title": "Senior AI Engineer",
+      "company": "Scale AI",
+      "industry": "AI data labeling / evals",
+      "location": "San Francisco, CA",
+      "seniority": "senior",
+      "description": "## About Scale AI\nScale provides high-quality data and evaluation infrastructure for the world's leading AI labs and enterprises.\n\n## Role Overview\nWe are hiring a Senior AI Engineer for the Evaluation & RAG product line — building LLM evaluation harnesses, golden-set construction tools, and RAG pipelines for enterprise customers.\n\n## Key Responsibilities\n- Build LLM evaluation pipelines (correctness, safety, helpfulness) at customer scale.\n- Ship production RAG systems integrating customer data with frontier models.\n- Develop tooling for prompt regression testing and benchmark management.\n- Partner with applied ML researchers on novel eval methodologies.\n- Drive engineering quality across services serving Fortune 500 customers.\n\n## Required Qualifications\n- 4+ years of ML / AI engineering experience, including 2+ shipping LLM features.\n- Hands-on RAG, vector databases, and prompt engineering.\n- Production Python with FastAPI / async services.\n- Familiarity with LLM APIs (OpenAI, Anthropic) and orchestration (LangChain, LlamaIndex).\n- Solid evaluation methodology (offline & online).\n\n## Nice-to-Have\n- Evaluation tooling experience (DeepEval, Promptfoo, Ragas).\n- Open-source contributions.\n- Customer-facing technical work.\n\n## Tech Stack\nPython, FastAPI, LangChain, OpenAI API, Anthropic API, Pinecone / Weaviate, Postgres, Docker, AWS.\n\n## Compensation\n$220k–$280k + equity."
+    },
+    {
+      "id": "06",
+      "title": "Senior Computer Vision Engineer",
+      "company": "Tesla Autopilot",
+      "industry": "autonomous vehicles",
+      "location": "Palo Alto, CA (on-site)",
+      "seniority": "senior",
+      "description": "## About Tesla Autopilot\nTesla's Autopilot team builds the perception and planning stack powering Full Self-Driving across millions of vehicles worldwide.\n\n## Role Overview\nWe are hiring a Senior Computer Vision Engineer to improve the perception stack: 3D object detection, occupancy networks, and multi-camera fusion.\n\n## Key Responsibilities\n- Design and train SOTA computer vision models for 3D perception.\n- Build large-scale data pipelines for auto-labelling vehicle camera fleets.\n- Optimize neural networks for on-device inference under strict latency budgets.\n- Collaborate with planning, prediction, and silicon teams.\n- Run ablations on multi-camera fusion architectures.\n\n## Required Qualifications\n- 5+ years of computer vision research / engineering experience.\n- Strong publication or production track record in object detection, segmentation, or depth estimation.\n- Deep PyTorch, CUDA, and model optimization expertise.\n- Experience with multi-view geometry and 3D vision.\n- Comfort working with massive video datasets (petabyte-scale).\n\n## Nice-to-Have\n- Prior autonomous driving or robotics experience.\n- C++ for production deployment.\n- Custom hardware / TensorRT optimization.\n\n## Tech Stack\nPyTorch, CUDA, C++, TensorRT, Linux, custom in-house frameworks.\n\n## Compensation\n$240k–$320k + equity."
+    },
+    {
+      "id": "07",
+      "title": "Quantitative Researcher",
+      "company": "Two Sigma",
+      "industry": "quantitative finance / HFT",
+      "location": "New York, NY (on-site)",
+      "seniority": "senior",
+      "description": "## About Two Sigma\nTwo Sigma is a leading systematic investment manager applying advanced research to financial markets.\n\n## Role Overview\nWe are hiring a Quantitative Researcher to develop alpha-generating signals and trading strategies on equities, futures, and options.\n\n## Key Responsibilities\n- Research and prototype statistical and ML-based trading signals.\n- Backtest strategies with attention to transaction cost modeling and capacity.\n- Collaborate with engineering on low-latency strategy deployment.\n- Conduct rigorous statistical analysis and peer review.\n- Publish internal research notes.\n\n## Required Qualifications\n- PhD or MS in a quantitative field (CS, math, statistics, physics, EE).\n- 3+ years of quant research, ideally on tick / minute-bar financial data.\n- Strong statistical foundation: hypothesis testing, time-series, signal decay.\n- Production-grade Python and C++ for low-latency code paths.\n- Demonstrated track record of alpha discovery.\n\n## Nice-to-Have\n- Experience with high-frequency or mid-frequency trading.\n- Options pricing or market microstructure.\n- Bayesian methods and causal inference.\n\n## Tech Stack\nC++, Python, kdb+/q, custom in-house quant libraries, Linux.\n\n## Compensation\n$300k–$500k base + bonus."
+    },
+    {
+      "id": "08",
+      "title": "Senior Data Scientist – Audio Recommendations",
+      "company": "Spotify",
+      "industry": "music streaming",
+      "location": "New York, NY (hybrid)",
+      "seniority": "senior",
+      "description": "## About Spotify\nSpotify is the world's most popular audio streaming subscription service with over 600M monthly active users.\n\n## Role Overview\nThe Personalization Mission is hiring a Senior Data Scientist to drive ML improvements on Discover Weekly, Daylist, and home-feed personalization.\n\n## Key Responsibilities\n- Build and ship recommendation models combining collaborative filtering with audio embeddings.\n- Run causal A/B experiments and report business-impact narratives to product leadership.\n- Mentor junior data scientists; raise modeling rigor across the team.\n- Partner with research on contextual personalization (time-of-day, listening session).\n- Productionize models on Spotify's ML platform.\n\n## Required Qualifications\n- 5+ years of applied ML / data science experience.\n- Strong recommendation systems background (CF, embeddings, ranking).\n- Production PyTorch or TensorFlow.\n- Rigorous experimentation skills (A/B tests, sequential testing).\n- Strong storytelling and stakeholder communication.\n\n## Nice-to-Have\n- Prior music, audio, or content domain experience.\n- Familiarity with audio embedding models.\n- Open-source contributions.\n\n## Tech Stack\nPython, PyTorch, TensorFlow, Scio (Scala), GCP BigQuery, Vertex AI, Kubeflow.\n\n## Compensation\n$210k–$270k + equity."
+    },
+    {
+      "id": "09",
+      "title": "Research Scientist – Reinforcement Learning",
+      "company": "Google DeepMind",
+      "industry": "AI research lab",
+      "location": "London, UK / Mountain View, CA",
+      "seniority": "senior",
+      "description": "## About DeepMind\nDeepMind is a world-leading AI research lab pursuing the frontier of artificial general intelligence.\n\n## Role Overview\nWe are hiring a Research Scientist on the Reinforcement Learning team to advance large-scale RL methods, including RL-from-human-feedback for foundation models.\n\n## Key Responsibilities\n- Lead original RL research with publication impact.\n- Design and run large-scale training experiments on TPU clusters.\n- Collaborate across teams on agent architectures and reward modeling.\n- Publish at NeurIPS, ICML, ICLR.\n- Mentor research engineers and interns.\n\n## Required Qualifications\n- PhD in machine learning, RL, or a closely related field.\n- First-author publications at top venues (NeurIPS, ICML, ICLR).\n- Strong theoretical and practical RL background.\n- Production-grade JAX or PyTorch.\n- Track record of pushing research from idea to publication.\n\n## Nice-to-Have\n- RLHF / alignment research.\n- Large-scale distributed training.\n- Open-source research contributions.\n\n## Tech Stack\nJAX, PyTorch, TPU/GPU clusters, custom RL frameworks.\n\n## Compensation\nCompetitive PhD-level research scientist comp + equity."
+    },
+    {
+      "id": "10",
+      "title": "Senior ML Engineer – Search & Ranking",
+      "company": "Booking.com",
+      "industry": "online travel / e-commerce",
+      "location": "Amsterdam, Netherlands (hybrid)",
+      "seniority": "senior",
+      "description": "## About Booking.com\nBooking.com is the world's largest online travel platform, connecting millions of travelers with accommodations every day.\n\n## Role Overview\nWe are hiring a Senior ML Engineer for the Search Ranking team to improve hotel ranking, query understanding, and personalization across the booking funnel.\n\n## Key Responsibilities\n- Improve learning-to-rank models for hotel search results.\n- Build query-understanding NLP models (intent, entity extraction).\n- Drive A/B experimentation on ranking changes with millions of daily users.\n- Own end-to-end model lifecycle (training, deployment, monitoring).\n- Collaborate with product and UX on search experience.\n\n## Required Qualifications\n- 5+ years of production ML experience.\n- Hands-on learning-to-rank or recommendation systems experience.\n- Strong NLP background (BERT, fine-tuning, embeddings).\n- Production Python and PyTorch / TensorFlow.\n- Solid online experimentation skills.\n\n## Nice-to-Have\n- Travel, e-commerce, or marketplace domain experience.\n- Multi-language NLP (Booking serves 40+ languages).\n- Causal inference for ranking.\n\n## Tech Stack\nPython, PyTorch, Spark, Airflow, AWS, Elasticsearch, FastAPI, Kafka.\n\n## Compensation\n€110k–€160k base + bonus + relocation."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+# Environment — never commit real secrets
+.env
+.env.local
+.env.*.local
+
+# Virtual environment
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.pyo
+
+# IDE / OS
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Outputs (optionally commit these if you want to share results)
+outputs/
+*.log
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# uv lock (include or exclude depending on your preference)
+# uv.lock
